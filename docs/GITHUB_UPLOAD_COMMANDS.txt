@@ -1,0 +1,17 @@
+Create GitHub repository:
+rfid-door-access-system
+
+Then run:
+
+cd ~/Downloads
+unzip rfid-door-access-system-github-ready.zip
+cd rfid-door-access-system-github-ready
+rm -rf .git
+
+git init
+git add .
+git commit -m "Initial commit - RFID Door Access System"
+git branch -M main
+git remote add origin https://github.com/hasanabdulslam/rfid-door-access-system.git
+printf "host=github.com\nprotocol=https\n\n" | git credential-osxkeychain erase
+git push -u origin main
